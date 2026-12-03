@@ -16,7 +16,7 @@
 
 ### `> whoami`
 
-Técnico superior en **Administración de Sistemas Informáticos en Red (ASIR)**, con experiencia en **soporte N1-N2** en un entorno educativo y un proyecto propio de infraestructura completa: VPN site-to-site, directorio LDAP, correo, monitorización y seguridad.
+Técnico superior en **Administración de Sistemas Informáticos en Red (ASIX)**, con experiencia en **soporte N1-N2** en un entorno educativo y un proyecto propio de infraestructura completa: VPN site-to-site, directorio LDAP, correo, monitorización y seguridad.
 
 Busco incorporarme a un **equipo de sistemas o soporte IT** para crecer en la administración de infraestructuras.
 
@@ -35,7 +35,7 @@ Busco incorporarme a un **equipo de sistemas o soporte IT** para crecer en la ad
 
 ### `> cat /proyectos/asir-ong`
 
-**Proyecto final ASIR — Infraestructura TI para una ONG.** Sede central y sucursal unidas por VPN IPsec site-to-site; correo, WiFi y VPN validan contra el mismo OpenLDAP.
+**Proyecto final ASIX — Infraestructura TI para una ONG.** Sede central y sucursal unidas por VPN IPsec site-to-site; correo, WiFi y VPN validan contra el mismo OpenLDAP.
 
 ```mermaid
 flowchart LR
